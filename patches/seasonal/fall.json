@@ -1,0 +1,49 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob Seasonal FA1 - Harvest Help (Fall 1-10)",
+      "Action": "EditData",
+      "Target": "Data/Events/Farm",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "fall" },
+      "Entries": {
+        "{{ModId}}_jacob_fa1/Friendship Jacob 1500/!SawEvent {{ModId}}_jacob_fa1/Season fall/DayOfMonth 1 2 3 4 5 6 7 8 9 10/Time 800 1400": "none/12 12/farmer 12 12 2 Jacob 10 12 1 Eloise 14 10 2/skippable/pause 500/emote Jacob 16/speak Jacob \"You should eat something. There's still light left.$u\"/pause 300/question fork \"[I'm fine.] / [Maybe you're right.]\" {{ModId}}_jacob_fa1_choice/fork {{ModId}}_jacob_fa1_choice/speak Jacob \"I know. Eat something anyway.$u\"/pause 400/faceDirection Eloise 2/speak Eloise \"We can stay. I'm not tired.$h\"/pause 300/speak Jacob \"You're always not tired.$s\"/emote Eloise 20/pause 600/end conversation/:/speak Jacob \"Good.$u#$b#Eloise has been asking about your chickens.$s#$b#Don't let her talk you into anything.$u\"/pause 200/move Eloise -1 0 2/speak Eloise \"Dad!$h\"/emote Jacob 56/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal FA2 - Delilah's Birthday (Fall, Village)",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "fall" },
+      "Entries": {
+        "{{ModId}}_jacob_fa2_village/Friendship Jacob 1750/!SawEvent {{ModId}}_jacob_fa2_village/Season fall/DayOfMonth 18 19 20 21 22/Time 900 1600": "none/12 14/farmer 12 14 0 Jacob 10 12 2/skippable/pause 600/emote Jacob 20/speak Jacob \"She hated birthdays.$s#$b#Said they were just death counters running the wrong way.$u\"/pause 400/speak Jacob \"She had a point. She usually did.$u\"/pause 600/faceDirection Jacob 2/speak Jacob \"She would have been forty-two.$s#$b#She would have been furious.$u\"/emote Jacob 56/pause 700/speak Jacob \"I don't know why that's funny. It just is.$u\"/pause 800/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal FA2 - Delilah's Birthday (Fall, Backyard)",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpBackyard",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "fall" },
+      "Entries": {
+        "{{ModId}}_jacob_fa2_backyard/Friendship Jacob 1750/!SawEvent {{ModId}}_jacob_fa2_backyard/Season fall/DayOfMonth 18 19 20 21 22/Time 900 1600": "none/4 6/farmer 4 6 0 Jacob 2 4 2/skippable/pause 600/emote Jacob 20/speak Jacob \"She hated birthdays.$s#$b#Said they were just death counters running the wrong way.$u\"/pause 400/speak Jacob \"She had a point. She usually did.$u\"/pause 600/faceDirection Jacob 2/speak Jacob \"She would have been forty-two.$s#$b#She would have been furious.$u\"/emote Jacob 56/pause 700/speak Jacob \"I don't know why that's funny. It just is.$u\"/pause 800/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal FA3 - Eloise's Report (Fall, VetHouse)",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_VetHouse",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "fall" },
+      "Entries": {
+        "{{ModId}}_jacob_fa3_vet/Friendship Eloise 1500/!SawEvent {{ModId}}_jacob_fa3_vet/Season fall/Time 1600 1900/!DayOfWeek Tue": "none/6 8/farmer 6 8 2 Eloise 4 6 1 Jacob 10 6 3/skippable/pause 300/speak Eloise \"Question one: what is your earliest memory of farming?$h\"/pause 400/speak Eloise \"Question two: what is the hardest part?$h\"/pause 300/emote Eloise 16/pause 400/speak Eloise \"Question six: what is your greatest achievement?$h\"/pause 400/question fork \"[This farm.] / [Staying here.] / [You can decide.]\" {{ModId}}_jacob_fa3_q6/fork {{ModId}}_jacob_fa3_q6/speak Eloise \"Good. I'll make that sound more interesting.$h\"/:/speak Eloise \"Authentic. I'll use that.$h\"/:/speak Eloise \"Collaborative. Dad will like that.$h\"/pause 500/faceDirection Jacob 2/emote Jacob 20/pause 400/faceDirection Jacob 3/speak Eloise \"I'm writing about two people. For efficiency.$h\"/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal FA3 - Eloise's Report (Fall, House)",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpHouse",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "fall" },
+      "Entries": {
+        "{{ModId}}_jacob_fa3_house/Friendship Eloise 1500/!SawEvent {{ModId}}_jacob_fa3_house/Season fall/Time 1600 1900/!DayOfWeek Tue": "none/4 8/farmer 4 8 2 Eloise 2 6 1 Jacob 8 6 3/skippable/pause 300/speak Eloise \"Question one: what is your earliest memory of farming?$h\"/pause 400/speak Eloise \"Question two: what is the hardest part?$h\"/pause 300/emote Eloise 16/pause 400/speak Eloise \"Question six: what is your greatest achievement?$h\"/pause 400/question fork \"[This farm.] / [Staying here.] / [You can decide.]\" {{ModId}}_jacob_fa3_q6/fork {{ModId}}_jacob_fa3_q6/speak Eloise \"Good. I'll make that sound more interesting.$h\"/:/speak Eloise \"Authentic. I'll use that.$h\"/:/speak Eloise \"Collaborative. Dad will like that.$h\"/pause 500/faceDirection Jacob 2/emote Jacob 20/pause 400/faceDirection Jacob 3/speak Eloise \"I'm writing about two people. For efficiency.$h\"/pause 600/end conversation"
+      }
+    }
+  ]
+}

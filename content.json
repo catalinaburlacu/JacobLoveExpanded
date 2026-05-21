@@ -1,0 +1,110 @@
+{
+  "Format": "2.0.0",
+  "ConfigSchema": {
+    "AllowJacobMarriage": {
+      "AllowValues": "true, false",
+      "Default": "false",
+      "Section": "Marriage",
+      "Description": "Allow Jacob to be marriageable. If set to false, Jacob will reject marriage proposals."
+    },
+    "Festival Dialogues": {
+      "AllowValues": "true, false",
+      "Default": "true",
+      "Section": "Content",
+      "Description": "Replace Jacob's festival dialogues with custom relationship-specific content."
+    },
+    "Enhanced Seasonal Dialogue": {
+      "AllowValues": "true, false",
+      "Default": "true",
+      "Section": "Content",
+      "Description": "Enable seasonal dialogue variations for Jacob."
+    },
+    "Marriage Events": {
+      "AllowValues": "true, false",
+      "Default": "true",
+      "Section": "Marriage",
+      "Description": "Enable post-marriage events between Jacob and the farmer. Only applies if AllowJacobMarriage is enabled.",
+      "When": { "AllowJacobMarriage": "true" }
+    }
+  },
+  "DynamicTokens": [
+    {
+      "Name": "JacobDating",
+      "Value": "false"
+    },
+    {
+      "Name": "JacobDating",
+      "Value": "true",
+      "When": {
+        "Relationship:Jacob": "Dating, Engaged"
+      }
+    },
+    {
+      "Name": "JacobMarried",
+      "Value": "false"
+    },
+    {
+      "Name": "JacobMarried",
+      "Value": "true",
+      "When": {
+        "Relationship:Jacob": "Married"
+      }
+    },
+    {
+      "Name": "JacobRomanceLevel",
+      "Value": "None"
+    },
+    {
+      "Name": "JacobRomanceLevel",
+      "Value": "Friend",
+      "When": {
+        "Hearts:Jacob |contains=0, 1, 2, 3, 4": true
+      }
+    },
+    {
+      "Name": "JacobRomanceLevel",
+      "Value": "Close",
+      "When": {
+        "Hearts:Jacob |contains=5, 6, 7": true
+      }
+    },
+    {
+      "Name": "JacobRomanceLevel",
+      "Value": "Deep",
+      "When": {
+        "Hearts:Jacob |contains=8, 9, 10": true
+      }
+    },
+    {
+      "Name": "JacobRomanceLevel",
+      "Value": "Intimate",
+      "When": {
+        "Relationship:Jacob": "Dating, Engaged"
+      }
+    },
+    {
+      "Name": "JacobRomanceLevel",
+      "Value": "Spouse",
+      "When": {
+        "Relationship:Jacob": "Married"
+      }
+    }
+  ],
+  "Changes": [
+    { "Action": "Include", "FromFile": "patches/jacob-status.json" },
+    { "Action": "Include", "FromFile": "patches/jacob-character-data.json" },
+    { "Action": "Include", "FromFile": "patches/friendship/events.json" },
+    { "Action": "Include", "FromFile": "patches/romance/events.json" },
+    { "Action": "Include", "FromFile": "patches/married/events.json", "When": { "AllowJacobMarriage": "true", "Marriage Events": "true" } },
+    { "Action": "Include", "FromFile": "patches/married/marriage-event.json", "When": { "AllowJacobMarriage": "true" } },
+    { "Action": "Include", "FromFile": "patches/marriage-disabled.json", "When": { "AllowJacobMarriage": "false" } },
+    { "Action": "Include", "FromFile": "patches/romance/jealousy-locations.json", "When": { "AllowJacobMarriage": "true" } },
+    { "Action": "Include", "FromFile": "patches/married/date-events.json", "When": { "AllowJacobMarriage": "true", "Marriage Events": "true" } },
+    { "Action": "Include", "FromFile": "patches/seasonal/dialogue.json", "When": { "Enhanced Seasonal Dialogue": "true" } },
+    { "Action": "Include", "FromFile": "patches/seasonal/spring.json", "When": { "Enhanced Seasonal Dialogue": "true" } },
+    { "Action": "Include", "FromFile": "patches/seasonal/summer.json", "When": { "Enhanced Seasonal Dialogue": "true" } },
+    { "Action": "Include", "FromFile": "patches/seasonal/fall.json", "When": { "Enhanced Seasonal Dialogue": "true" } },
+    { "Action": "Include", "FromFile": "patches/seasonal/winter.json", "When": { "Enhanced Seasonal Dialogue": "true" } },
+    { "Action": "Include", "FromFile": "patches/festivals/dialogue.json", "When": { "Festival Dialogues": "true" } }
+  ]
+}

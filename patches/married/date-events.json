@@ -1,0 +1,49 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob - Post-Marriage Date Event 1 - Homestead Walk",
+      "Action": "EditData",
+      "Target": "Data/Events/Farm",
+      "When": { "AllowJacobMarriage": "true", "JacobMarried": "true" },
+      "Entries": {
+        "{{ModId}}_jacob_date_homestead/Spouse Jacob/!SawEvent {{ModId}}_jacob_date_homestead/Year 1 2 3 4/Season spring summer fall/Time 900 1700": "none/10 10/farmer 10 10 2 Jacob 12 10 3/skippable/pause 400/speak Jacob \"I wanted to walk the property with you.$u#$b#See it the way you do.$s\"/pause 500/move Jacob 3 0 0/emote Jacob 20/pause 400/speak Jacob \"You've made this place better.$s#$b#I see it everywhere.$u\"/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob - Post-Marriage Date Event 2 - Tower Visit",
+      "Action": "EditData",
+      "Target": "Data/Events/WizardHouse",
+      "When": { "AllowJacobMarriage": "true", "JacobMarried": "true", "Hearts:Jacob |contains=12, 13, 14": true },
+      "Entries": {
+        "{{ModId}}_jacob_date_tower/Spouse Jacob/!SawEvent {{ModId}}_jacob_date_tower/Year 2 3 4/Season winter/Time 1000 1600": "none/5 8/farmer 5 8 0 Jacob 5 6 1/skippable/pause 400/speak Jacob \"The wizard said we could visit today.$u#$b#I wanted to bring you.$s\"/pause 500/speak Jacob \"Magic's not something I understand.$s#$b#But standing here with you? That I understand.$u\"/emote Jacob 20/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob - Post-Marriage Date Event 3 - Clinic Teaching",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_VetHouse",
+      "When": { "AllowJacobMarriage": "true", "JacobMarried": "true", "Hearts:Jacob": "14" },
+      "Entries": {
+        "{{ModId}}_jacob_date_teaching/Spouse Jacob/!SawEvent {{ModId}}_jacob_date_teaching/Year 2 3 4/Time 1000 1600": "none/6 8/farmer 6 8 2 Jacob 8 6 1/skippable/pause 400/speak Jacob \"Come. I want to teach you some basics about animal care.$u#$b#So you understand what I do.$s\"/pause 500/move Jacob 2 0 0/speak Jacob \"This is what I love about my work.$s#$b#The trust they give us.$u\"/pause 400/speak Jacob \"The way you trust me.$u#$b#Same principle.$s\"/emote Jacob 20/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob - Post-Marriage Date Event 4 - Quiet Moment",
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "When": { "AllowJacobMarriage": "true", "JacobMarried": "true", "Hearts:Jacob |contains=12, 13, 14": true },
+      "Entries": {
+        "{{ModId}}_jacob_date_quiet/Spouse Jacob/!SawEvent {{ModId}}_jacob_date_quiet/Time 1800 2200": "none/4 6/farmer 4 6 0 Jacob 4 4 1/skippable/pause 600/speak Jacob \"I love mornings and nights like this.$s#$b#No rushing. No obligations.$u#$b#Just us.$s\"/pause 700/emote Jacob 20/speak Jacob \"Thank you for choosing this life with me.$u\"/pause 800/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob - Post-Marriage Date Event 5 - Anniversary",
+      "Action": "EditData",
+      "Target": "Data/Events/Farm",
+      "When": { "AllowJacobMarriage": "true", "JacobMarried": "true", "Day": "{{CustomTokens: AnniversaryDay}}", "Hearts:Jacob": "14" },
+      "Entries": {
+        "{{ModId}}_jacob_date_anniversary/Spouse Jacob": "none/10 10/farmer 10 10 2 Jacob 12 10 3/skippable/pause 600/emote Jacob 20/speak Jacob \"I can't believe it's been a year.$s#$b#A year married to you.$u\"/pause 400/speak Jacob \"Best decision I've ever made.$s\"/pause 500/speak Jacob \"Well, second best.$u#$b#Finding you was first.$s\"/emote Jacob 56/pause 600/end conversation"
+      }
+    }
+  ]
+}

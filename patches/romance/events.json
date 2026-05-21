@@ -1,0 +1,77 @@
+{
+  "Changes": [
+
+    {
+      "LogName": "Jacob R1 - After the Bouquet (8h romance)",
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "Entries": {
+        "{{ModId}}_jacob_r1/Friendship Jacob 2000/SawEvent {{ModId}}_jacob_f5/!SawEvent {{ModId}}_jacob_r1/Dating Jacob/Time 600 1000": "none/4 6/farmer 4 6 2 Jacob 4 4 2/skippable/pause 400/emote Jacob 16/speak Jacob \"I brought coffee.$u#$b#I also had a speech. Very prepared. Gone completely.$s#$b#The coffee's better anyway.$u\"/pause 500/emote Jacob 20/pause 300/speak Jacob \"I've been thinking.$s#$b#About things. In general.$u#$b#I don't know what I'm doing, for the record.$u\"/pause 600/speak Jacob \"But I'd like to keep whatever this is.$u#$b#If you would.$s\"/pause 800/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob R2 - What Eloise Said (10h) - EastScarp Village",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "Entries": {
+        "{{ModId}}_jacob_r2/Friendship Jacob 2500/SawEvent {{ModId}}_jacob_r1/!SawEvent {{ModId}}_jacob_r2/!DayOfWeek Tue/Time 1700 2000": "none/10 8/farmer 10 8 0 Jacob 10 6 2/skippable/pause 400/emote Jacob 16/speak Jacob \"She's nine years old.$u#$b#She was giving me relationship advice.$s\"/emote Jacob 56/pause 500/speak Jacob \"She said and I'm quoting exactly: Dad you look less sad. Don't ruin it.$s\"/pause 600/speak Jacob \"I didn't know whether to laugh or cry.$u\"/pause 400/speak Jacob \"I did both.$u\"/pause 700/speak Jacob \"You deserve to know she approves.$u#$b#She doesn't approve of most things.$s#$b#It means something.$u\"/pause 800/question fork \"[She's right, don't ruin it.] / [She sounds just like you.]\" {{ModId}}_jacob_r2_choice/fork {{ModId}}_jacob_r2_choice/speak Jacob \"I'm doing my best.$u\"/end conversation/:/speak Jacob \"Yoba, I hope not.$s\"/emote Jacob 56/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob R2 - What Eloise Said (10h) - Custom Backyard",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpBackyard",
+      "Entries": {
+        "{{ModId}}_jacob_r2/Friendship Jacob 2500/SawEvent {{ModId}}_jacob_r1/!SawEvent {{ModId}}_jacob_r2/!DayOfWeek Tue/Time 1700 2000": "none/10 8/farmer 10 8 0 Jacob 10 6 2/skippable/pause 400/emote Jacob 16/speak Jacob \"She's nine years old.$u#$b#She was giving me relationship advice.$s\"/emote Jacob 56/pause 500/speak Jacob \"She said and I'm quoting exactly: Dad you look less sad. Don't ruin it.$s\"/pause 600/speak Jacob \"I didn't know whether to laugh or cry.$u\"/pause 400/speak Jacob \"I did both.$u\"/pause 700/speak Jacob \"You deserve to know she approves.$u#$b#She doesn't approve of most things.$s#$b#It means something.$u\"/pause 800/question fork \"[She's right, don't ruin it.] / [She sounds just like you.]\" {{ModId}}_jacob_r2_choice/fork {{ModId}}_jacob_r2_choice/speak Jacob \"I'm doing my best.$u\"/end conversation/:/speak Jacob \"Yoba, I hope not.$s\"/emote Jacob 56/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob R3 - Clint's Opinion (11h)",
+      "Action": "EditData",
+      "Target": "Data/Events/Blacksmith",
+      "Entries": {
+        "{{ModId}}_jacob_r3/Friendship Jacob 2750/SawEvent {{ModId}}_jacob_r2/!SawEvent {{ModId}}_jacob_r3/Time 900 1600/!FestivalDay": "none/4 10/farmer 4 10 0 Clint 6 8 2/skippable/pause 400/emote Clint 16/speak Clint \"Oh. You're the farmer.$s\"/pause 500/speak Clint \"He told me he'd made a friend on the farm.$u#$b#A friend.$s#$b#That's Jacob's idea of emotional honesty.$s\"/emote Clint 8/pause 600/speak Clint \"He didn't tell you he hadn't told me, did he.$s\"/pause 400/speak Clint \"Classic.$s\"/pause 700/speak Clint \"He doesn't handle things well. When it matters. He just goes quiet.$s#$b#Took him two years to tell me about Delilah.$s\"/pause 500/speak Clint \"Anyway.$s\"/pause 600/speak Clint \"I'm glad.$s#$b#He seems lighter.$s#$b#Take care of him.$s\"/pause 800/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob R4 - Delilah's Locket (12h) - EastScarp Vet House",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_VetHouse",
+      "Entries": {
+        "{{ModId}}_jacob_r4/Friendship Jacob 3000/SawEvent {{ModId}}_jacob_f2/SawEvent {{ModId}}_jacob_r3/!SawEvent {{ModId}}_jacob_r4/!DayOfWeek Tue/Time 1800 2100": "none/8 14/farmer 8 14 0 Jacob 6 14 1/skippable/pause 600/emote Jacob 16/speak Jacob \"You don't have to.$u\"/pause 300/speak Jacob \"Sit down if you want.$u\"/pause 700/speak Jacob \"There's a pressed flower. Letters. This.$u\"/pause 500/speak Jacob \"She was particular.$s#$b#About people. About what was worth her time.$s\"/pause 600/speak Jacob \"She would have liked you.$s#$b#That's not a small thing to say.$s\"/pause 900/emote Jacob 20/pause 500/speak Jacob \"I think I'm ready.$u\"/pause 1000/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob R4 - Delilah's Locket (12h) - Custom House",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpHouse",
+      "Entries": {
+        "{{ModId}}_jacob_r4/Friendship Jacob 3000/SawEvent {{ModId}}_jacob_f2/SawEvent {{ModId}}_jacob_r3/!SawEvent {{ModId}}_jacob_r4/!DayOfWeek Tue/Time 1800 2100": "none/8 14/farmer 8 14 0 Jacob 6 14 1/skippable/pause 600/emote Jacob 16/speak Jacob \"You don't have to.$u\"/pause 300/speak Jacob \"Sit down if you want.$u\"/pause 700/speak Jacob \"There's a pressed flower. Letters. This.$u\"/pause 500/speak Jacob \"She was particular.$s#$b#About people. About what was worth her time.$s\"/pause 600/speak Jacob \"She would have liked you.$s#$b#That's not a small thing to say.$s\"/pause 900/emote Jacob 20/pause 500/speak Jacob \"I think I'm ready.$u\"/pause 1000/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob R5 - Family Dinner (13h) - EastScarp Vet House",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_VetHouse",
+      "Entries": {
+        "{{ModId}}_jacob_r5/Friendship Jacob 3250/Friendship Eloise 2000/SawEvent {{ModId}}_jacob_r4/!SawEvent {{ModId}}_jacob_r5/DayOfWeek Thu Sat/Time 1700 1900": "none/10 8/farmer 10 8 2 Jacob 8 6 2 Eloise 12 6 3 Vivienne 6 6 1/skippable/pause 400/emote Vivienne 16/speak Vivienne \"So. Can you cook?$u\"/pause 300/speak Eloise \"They can make jam.$h\"/pause 200/speak Vivienne \"Jam is not food.$u\"/pause 300/speak Jacob \"Mum.$u\"/pause 200/speak Vivienne \"I'm asking important questions.$u\"/pause 500/speak Vivienne \"Jam is a condiment at best.$u#$b#I'm asking if you can feed my son.$u\"/emote Jacob 8/pause 400/speak Jacob \"She means well.$u\"/pause 300/speak Eloise \"She definitely means well.$h\"/pause 500/speak Vivienne \"I had decided before you arrived.$u#$b#I always do. Jacob worries.$s\"/emote Jacob 8/pause 600/speak Eloise \"You do worry a lot, Dad.$h\"/pause 800/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob R5 - Family Dinner (13h) - Custom House",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpHouse",
+      "Entries": {
+        "{{ModId}}_jacob_r5/Friendship Jacob 3250/Friendship Eloise 2000/SawEvent {{ModId}}_jacob_r4/!SawEvent {{ModId}}_jacob_r5/DayOfWeek Thu Sat/Time 1700 1900": "none/10 8/farmer 10 8 2 Jacob 8 6 2 Eloise 12 6 3 Vivienne 6 6 1/skippable/pause 400/emote Vivienne 16/speak Vivienne \"So. Can you cook?$u\"/pause 300/speak Eloise \"They can make jam.$h\"/pause 200/speak Vivienne \"Jam is not food.$u\"/pause 300/speak Jacob \"Mum.$u\"/pause 200/speak Vivienne \"I'm asking important questions.$u\"/pause 500/speak Vivienne \"Jam is a condiment at best.$u#$b#I'm asking if you can feed my son.$u\"/emote Jacob 8/pause 400/speak Jacob \"She means well.$u\"/pause 300/speak Eloise \"She definitely means well.$h\"/pause 500/speak Vivienne \"I had decided before you arrived.$u#$b#I always do. Jacob worries.$s\"/emote Jacob 8/pause 600/speak Eloise \"You do worry a lot, Dad.$h\"/pause 800/end conversation"
+      }
+    }
+
+  ]
+}

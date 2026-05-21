@@ -1,0 +1,86 @@
+{
+  "Changes": [
+
+    {
+      "LogName": "Jacob F1 - The Patient (3h) - EastScarp Village",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "Entries": {
+        "{{ModId}}_jacob_f1/Friendship Jacob 750/!SawEvent {{ModId}}_jacob_f1/Time 900 1700/!Season winter": "none/16 10/farmer 16 10 3 Jacob 14 10 1 Eloise 12 10 1/skippable/pause 500/faceDirection Jacob 2/emote Jacob 16/speak Jacob \"It was going to be a few minutes.$u#$b#The leg looked worse than it is.$s\"/pause 400/faceDirection Eloise 2/emote Eloise 16/speak Eloise \"Gerald has been here three days, Dad.$h\"/emote Jacob 8/pause 600/speak Jacob \"I'm aware.$u\"/pause 300/move Eloise 2 0 1/speak Eloise \"Hi! Are you going to help with Gerald? He likes blueberries.$h\"/pause 500/faceDirection farmer 3/pause 800/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob F1 - The Patient (3h) - Custom EastScarp",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarp",
+      "Entries": {
+        "{{ModId}}_jacob_f1/Friendship Jacob 750/!SawEvent {{ModId}}_jacob_f1/Time 900 1700/!Season winter": "none/16 10/farmer 16 10 3 Jacob 14 10 1 Eloise 12 10 1/skippable/pause 500/faceDirection Jacob 2/emote Jacob 16/speak Jacob \"It was going to be a few minutes.$u#$b#The leg looked worse than it is.$s\"/pause 400/faceDirection Eloise 2/emote Eloise 16/speak Eloise \"Gerald has been here three days, Dad.$h\"/emote Jacob 8/pause 600/speak Jacob \"I'm aware.$u\"/pause 300/move Eloise 2 0 1/speak Eloise \"Hi! Are you going to help with Gerald? He likes blueberries.$h\"/pause 500/faceDirection farmer 3/pause 800/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob F2 - Delilah's Garden (5h) - EastScarp Village",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "Entries": {
+        "{{ModId}}_jacob_f2/Friendship Jacob 1250/!SawEvent {{ModId}}_jacob_f2/Time 900 1800/Season spring summer": "none/10 14/farmer 10 14 2 Jacob 8 14 2/skippable/pause 600/emote Jacob 16/speak Jacob \"I know what you're thinking.$u\"/pause 300/speak Jacob \"I kill mint.$s#$b#Mint. Which is a weed.$u#$b#She could grow anything.$s#$b#Three weeks and the rosemary's done.$u\"/pause 400/question fork \"[Leave him to it] / [Offer to help]\" {{ModId}}_jacob_f2_choice/fork {{ModId}}_jacob_f2_choice/speak Jacob \"Right.$s#$b#I should get back to the clinic.$u#$b#Thanks for not making a thing of it.$s\"/end conversation/:/move farmer -2 0 3/speak Jacob \"You don't have to.$u\"/pause 300/speak Jacob \"Alright.$u\"/pause 400/emote Jacob 20/pause 1000/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob F2 - Delilah's Garden (5h) - Custom Backyard",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpBackyard",
+      "Entries": {
+        "{{ModId}}_jacob_f2/Friendship Jacob 1250/!SawEvent {{ModId}}_jacob_f2/Time 900 1800/Season spring summer": "none/10 14/farmer 10 14 2 Jacob 8 14 2/skippable/pause 600/emote Jacob 16/speak Jacob \"I know what you're thinking.$u\"/pause 300/speak Jacob \"I kill mint.$s#$b#Mint. Which is a weed.$u#$b#She could grow anything.$s#$b#Three weeks and the rosemary's done.$u\"/pause 400/question fork \"[Leave him to it] / [Offer to help]\" {{ModId}}_jacob_f2_choice/fork {{ModId}}_jacob_f2_choice/speak Jacob \"Right.$s#$b#I should get back to the clinic.$u#$b#Thanks for not making a thing of it.$s\"/end conversation/:/move farmer -2 0 3/speak Jacob \"You don't have to.$u\"/pause 300/speak Jacob \"Alright.$u\"/pause 400/emote Jacob 20/pause 1000/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob F3 - Tuesday Evening (7h)",
+      "Action": "EditData",
+      "Target": "Data/Events/Saloon",
+      "Entries": {
+        "{{ModId}}_jacob_f3/Friendship Jacob 1750/!SawEvent {{ModId}}_jacob_f3/Time 1800 2200/DayOfWeek Tue": "saloon/20 12/farmer 20 12 0 Jacob 22 12 3/skippable/pause 500/emote Jacob 16/speak Jacob \"I didn't expect to see you here.$u\"/pause 300/speak Jacob \"Sit down if you want. Just finishing rounds.$u\"/pause 700/speak Jacob \"There's a farmer in Zuzu City. Same cow. Same ditch. Every Tuesday for three years.$u#$b#The cow knows the way home. She just doesn't bother anymore.$s\"/emote Jacob 20/pause 400/speak Jacob \"I used to dread the drive home.$s#$b#Big empty house.$s\"/pause 800/speak Jacob \"It's less empty now.$s\"/pause 1000/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob F4 - Eloise's Test (8h) - EastScarp Village",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "Entries": {
+        "{{ModId}}_jacob_f4/Friendship Jacob 2000/Friendship Eloise 1000/!SawEvent {{ModId}}_jacob_f4/DayOfWeek Sat Sun": "none/14 18/farmer 14 18 0 Eloise 14 16 2/skippable/pause 300/speak Eloise \"I'm not being mean. I just need to know some things.$h\"/pause 400/speak Eloise \"Question one: do you actually like birds?$h\"/question fork \"[Yes, very much] / [I'm still learning] / [Honestly? Not really]\" {{ModId}}_jacob_f4_q1/fork {{ModId}}_jacob_f4_q1/speak Eloise \"Okay.$h\"/:/speak Eloise \"That's fine. Dad didn't either at first.$h\"/:/speak Eloise \"Honest. Good.$h\"/pause 400/speak Eloise \"Question two: do you know how to treat a sprained wing?$h\"/pause 300/speak Eloise \"You can say no. Dad would say no and he's literally a vet.$h\"/pause 600/speak Eloise \"Question three: would you stay if Dad got sad again?$h\"/pause 800/speak Eloise \"...$h\"/pause 600/speak Eloise \"Okay. You can keep coming around.$h\"/emote Eloise 32/pause 400/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob F4 - Eloise's Test (8h) - Custom EastScarp",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarp",
+      "Entries": {
+        "{{ModId}}_jacob_f4/Friendship Jacob 2000/Friendship Eloise 1000/!SawEvent {{ModId}}_jacob_f4/DayOfWeek Sat Sun": "none/14 18/farmer 14 18 0 Eloise 14 16 2/skippable/pause 300/speak Eloise \"I'm not being mean. I just need to know some things.$h\"/pause 400/speak Eloise \"Question one: do you actually like birds?$h\"/question fork \"[Yes, very much] / [I'm still learning] / [Honestly? Not really]\" {{ModId}}_jacob_f4_q1/fork {{ModId}}_jacob_f4_q1/speak Eloise \"Okay.$h\"/:/speak Eloise \"That's fine. Dad didn't either at first.$h\"/:/speak Eloise \"Honest. Good.$h\"/pause 400/speak Eloise \"Question two: do you know how to treat a sprained wing?$h\"/pause 300/speak Eloise \"You can say no. Dad would say no and he's literally a vet.$h\"/pause 600/speak Eloise \"Question three: would you stay if Dad got sad again?$h\"/pause 800/speak Eloise \"...$h\"/pause 600/speak Eloise \"Okay. You can keep coming around.$h\"/emote Eloise 32/pause 400/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob F5 - The Van (9h) - EastScarp Village",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "Entries": {
+        "{{ModId}}_jacob_f5/Friendship Jacob 2250/!SawEvent {{ModId}}_jacob_f5/Time 800 1200/!DayOfWeek Tue": "none/6 20/farmer 6 20 1 Jacob 8 20 3/skippable/pause 400/emote Jacob 16/speak Jacob \"You can have a look. Most people don't ask.$u\"/pause 500/speak Jacob \"Splints, suture kit, emergency sedation. Everything has a place.$u\"/pause 600/speak Jacob \"There was a case years ago. Mare, colic.$s#$b#I didn't get there in time.$s#$b#After that I reorganised everything. So I'd never lose a minute.$u\"/pause 700/speak Jacob \"There's a lot of death in this job.$s#$b#I think I chose it because Delilah was sick and I needed to feel useful.$s\"/pause 900/speak Jacob \"I don't usually say that out loud.$u\"/pause 1000/speak Jacob \"I'm going as far as the valley road. If you have nowhere to be.$u\"/pause 800/emote farmer 32/pause 1000/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob F5 - The Van (9h) - Custom EastScarp",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarp",
+      "Entries": {
+        "{{ModId}}_jacob_f5/Friendship Jacob 2250/!SawEvent {{ModId}}_jacob_f5/Time 800 1200/!DayOfWeek Tue": "none/6 20/farmer 6 20 1 Jacob 8 20 3/skippable/pause 400/emote Jacob 16/speak Jacob \"You can have a look. Most people don't ask.$u\"/pause 500/speak Jacob \"Splints, suture kit, emergency sedation. Everything has a place.$u\"/pause 600/speak Jacob \"There was a case years ago. Mare, colic.$s#$b#I didn't get there in time.$s#$b#After that I reorganised everything. So I'd never lose a minute.$u\"/pause 700/speak Jacob \"There's a lot of death in this job.$s#$b#I think I chose it because Delilah was sick and I needed to feel useful.$s\"/pause 900/speak Jacob \"I don't usually say that out loud.$u\"/pause 1000/speak Jacob \"I'm going as far as the valley road. If you have nowhere to be.$u\"/pause 800/emote farmer 32/pause 1000/end conversation"
+      }
+    }
+
+  ]
+}

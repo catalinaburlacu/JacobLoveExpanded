@@ -1,0 +1,40 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob Seasonal WI1 - The Frozen Trough (Winter 1-7)",
+      "Action": "EditData",
+      "Target": "Data/Events/Farm",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "winter" },
+      "Entries": {
+        "{{ModId}}_jacob_wi1/Friendship Jacob 1000/!SawEvent {{ModId}}_jacob_wi1/Season winter/DayOfMonth 1 2 3 4 5 6 7/Time 700 1100": "none/10 14/farmer 10 14 0 Jacob 8 14 1/skippable/pause 400/emote Jacob 16/speak Jacob \"I sent a note. You might not have seen it.$u\"/pause 400/speak Jacob \"Cold snaps are hard on livestock. I thought I'd check.$u\"/pause 600/move Jacob 0 -1 2/speak Jacob \"You're allowed to ask for help, you know.$u\"/pause 300/question fork \"[I know.] / [It's not that simple.]\" {{ModId}}_jacob_wi1_choice/fork {{ModId}}_jacob_wi1_choice/speak Jacob \"I know. I'm telling you anyway.$u\"/emote Jacob 20/pause 600/end conversation/:/speak Jacob \"No. But I'm available anyway.$u\"/pause 400/emote Jacob 20/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal WI2 - Vivienne's Recipe (Winter, VetHouse)",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_VetHouse",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "winter" },
+      "Entries": {
+        "{{ModId}}_jacob_wi2_vet/Friendship Jacob 1500/SawEvent {{ModId}}_jacob_sp3_village/!SawEvent {{ModId}}_jacob_wi2_vet/Season winter/DayOfWeek Sat Sun/Time 1000 1600": "none/6 8/farmer 6 8 2 Vivienne 4 6 2 Eloise 8 6 3 Jacob 12 6 3/skippable/pause 400/speak Vivienne \"More salt.$u\"/pause 200/speak Eloise \"You always say more salt.$h\"/pause 200/speak Vivienne \"I am always right.$u\"/pause 500/speak Vivienne \"Now. You're going to chop those.$u\"/pause 400/faceDirection Jacob 2/emote Jacob 56/pause 300/faceDirection Jacob 3/speak Jacob \"She won't let me help.$u#$b#She says I hover.$s\"/pause 600/speak Vivienne \"You do hover.$u\"/pause 400/speak Jacob \"I'm being attentive.$u\"/speak Vivienne \"You're hovering.$u\"/pause 600/emote Eloise 56/pause 800/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal WI2 - Vivienne's Recipe (Winter, House)",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpHouse",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "winter" },
+      "Entries": {
+        "{{ModId}}_jacob_wi2_house/Friendship Jacob 1500/SawEvent {{ModId}}_jacob_sp3_outskirts/!SawEvent {{ModId}}_jacob_wi2_house/Season winter/DayOfWeek Sat Sun/Time 1000 1600": "none/4 8/farmer 4 8 2 Vivienne 2 6 2 Eloise 6 6 3 Jacob 10 6 3/skippable/pause 400/speak Vivienne \"More salt.$u\"/pause 200/speak Eloise \"You always say more salt.$h\"/pause 200/speak Vivienne \"I am always right.$u\"/pause 500/speak Vivienne \"Now. You're going to chop those.$u\"/pause 400/faceDirection Jacob 2/emote Jacob 56/pause 300/faceDirection Jacob 3/speak Jacob \"She won't let me help.$u#$b#She says I hover.$s\"/pause 600/speak Vivienne \"You do hover.$u\"/pause 400/speak Jacob \"I'm being attentive.$u\"/speak Vivienne \"You're hovering.$u\"/pause 600/emote Eloise 56/pause 800/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal WI3 - Long Night (Winter, evening)",
+      "Action": "EditData",
+      "Target": "Data/Events/Saloon",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "winter" },
+      "Entries": {
+        "{{ModId}}_jacob_wi3/Friendship Jacob 2000/!SawEvent {{ModId}}_jacob_wi3/Season winter/Time 1900 2200/!DayOfWeek Tue": "saloon/20 16/farmer 20 16 3 Jacob 18 14 3/skippable/pause 600/emote Jacob 16/speak Jacob \"Didn't expect to still be here at this hour.$u\"/pause 500/move Jacob 0 -2 2/pause 700/speak Jacob \"Winter used to be my worst season.$s\"/pause 800/speak Jacob \"This is better than it was.$u\"/pause 1200/end conversation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob - Basic Character Data",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Fields": {
+        "Jacob": {
+          "CanBeRomanced": true,
+          "CanSocialize": true,
+          "Companions": [ "Eloise" ],
+          "Gender": "Male"
+        }
+      }
+    },
+    {
+      "LogName": "Jacob - Set to Marriageable (when enabled)",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "When": { "AllowJacobMarriage": "true" },
+      "Fields": {
+        "Jacob": {
+          "CanMarry": true,
+          "datingVillagerRejection": "Încă nu sunt gata pentru un pas atât de greu... Poate că într-o zi în viitor voi lua o hotărâre atât de importantă. Pentru acum, vreau să rămân cum sunt.",
+          "marriageRejection": "Îmi pare rău, dar nu pot. Eu... încă nu sunt gata."
+        }
+      }
+    },
+    {
+      "LogName": "Jacob - Set to Not Marriageable (when disabled)",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "When": { "AllowJacobMarriage": "false" },
+      "Fields": {
+        "Jacob": {
+          "CanMarry": false
+        }
+      }
+    }
+  ]
+}

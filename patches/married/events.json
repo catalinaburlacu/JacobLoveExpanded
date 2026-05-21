@@ -1,0 +1,50 @@
+{
+  "Changes": [
+
+    {
+      "LogName": "Jacob M1 - Delilah's Dream (14h, Y2+, spring)",
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "Entries": {
+        "{{ModId}}_jacob_m1/Spouse Jacob/!SawEvent {{ModId}}_jacob_m1/Year 2/Season spring/Time 600 1000": "none/6 8/farmer 6 8 2 Jacob 4 6 1/skippable/pause 500/emote Jacob 16/speak Jacob \"Sleep alright?$u\"/pause 400/speak Jacob \"I had a dream about Delilah.$s#$b#First one in years.$u#$b#I thought it would feel worse than it does.$s\"/pause 600/speak Jacob \"She was laughing at me.$s#$b#Said 'finally, you ridiculous man.'$u\"/emote Jacob 20/pause 500/speak Jacob \"Very Delilah.$s#$b#I think that was her approving.$u\"/pause 700/speak Jacob \"Coffee?$u\"/pause 400/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob M2 - Eloise's Letter (married, Y1, summer)",
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "Entries": {
+        "{{ModId}}_jacob_m2/Spouse Jacob/!SawEvent {{ModId}}_jacob_m2/Year 1/Season summer/Time 1000 1800": "none/8 6/farmer 8 6 2 Eloise 6 4 3/skippable/pause 400/emote Eloise 16/speak Eloise \"Oh. I didn't hear you.$h\"/pause 300/move Eloise 0 -1 2/speak Eloise \"I'm writing to Sora. My pen pal at the community centre.$h#$b#I'm describing the farm. And the birds.$h\"/pause 500/speak Eloise \"And I wrote 'my other parent who is the farmer.'$h#$b#I didn't plan to. It just seemed like the right word.$h\"/pause 600/speak Eloise \"Is it weird?$h\"/pause 400/question fork \"[No. It's exactly right.] / [Only if you want it to be.]\" {{ModId}}_jacob_m2_choice/fork {{ModId}}_jacob_m2_choice/speak Eloise \"Good. Now go away I'm writing.$h\"/end conversation/:/speak Eloise \"Yeah. I do.$h\"/pause 400/speak Eloise \"Now go away I'm writing.$h\"/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob M3 - Night Call (married, Y1, fall)",
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "Entries": {
+        "{{ModId}}_jacob_m3/Spouse Jacob/!SawEvent {{ModId}}_jacob_m3/Year 1/Season fall": "none/4 10/farmer 4 10 0 Jacob 2 10 1/skippable/pause 600/emote Jacob 16/speak Jacob \"Go back to sleep.$s#$b#I'll be back before you notice.$u\"/pause 500/speak Jacob \"Go back to sleep anyway.$u\"/pause 200/move Jacob 2 0 2/emote Jacob 20/pause 500/speak Jacob \"Horse colic. Few hours at most.$u#$b#There's coffee on the counter.$s#$b#You won't want it. Drink it anyway.$u\"/pause 600/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob M4 - Vivienne's Visit (married, Y2+)",
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "Entries": {
+        "{{ModId}}_jacob_m4/Spouse Jacob/!SawEvent {{ModId}}_jacob_m4/Year 2/Friendship Vivienne 1000/!FestivalDay": "none/8 10/farmer 8 10 0 Vivienne 6 8 2/skippable/pause 400/emote Vivienne 16/speak Vivienne \"I'm not easy to impress. Just so you know.$u\"/pause 600/emote Vivienne 20/speak Vivienne \"He laughs more now.$u#$b#I've been waiting for that for a very long time.$s\"/pause 500/faceDirection Vivienne 1/speak Vivienne \"I'm telling you because you should know.$u#$b#Not so you get a big head.$u\"/emote Vivienne 32/pause 700/speak Vivienne \"You have impressed me.$u\"/pause 800/end conversation"
+      }
+    },
+
+    {
+      "LogName": "Jacob M5 - The First Snow (married, Y2+, winter)",
+      "Action": "EditData",
+      "Target": "Data/Events/Farm",
+      "Entries": {
+        "{{ModId}}_jacob_m5/Spouse Jacob/!SawEvent {{ModId}}_jacob_m5/Year 2/Season winter/Weather snow/Time 600 1200": "rain/10 8/farmer 10 8 2 Jacob 12 8 3 Eloise 8 6 2/skippable/pause 400/emote Eloise 16/speak Eloise \"You have to catch one on your tongue. It's a rule.$h\"/pause 300/speak Jacob \"That's not a rule.$s\"/pause 200/speak Eloise \"It is now.$h\"/pause 500/move Eloise 0 2 2/speak Eloise \"You're both doing it wrong.$h\"/pause 400/faceDirection Jacob 2/emote Jacob 56/pause 400/move Jacob -1 0 2/pause 600/speak Jacob \"She's right, this is humiliating.$u\"/emote Jacob 20/pause 800/end conversation"
+      }
+    }
+
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob Marriage Rejection - Marriage Disabled",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jacob",
+      "When": { "AllowJacobMarriage": "false" },
+      "Entries": {
+        "reject_marriage": "Încă nu sunt gata pentru un pas atât de greu... Poate că într-o zi în viitor voi lua o hotărâre atât de importantă. Pentru acum, vreau să rămân cum sunt.",
+        "marry_Rejected": "Îmi pare rău, dar nu pot. Eu... încă nu sunt gata. Nu e vorba de tine. E vorba de mine. Trebuie să..."
+      }
+    }
+  ]
+}

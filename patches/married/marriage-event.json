@@ -1,0 +1,22 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob - Just Married Event",
+      "Action": "EditData",
+      "Target": "Data/Events/BoutiqueBackRoom",
+      "When": { "AllowJacobMarriage": "true" },
+      "Entries": {
+        "{{ModId}}_jacob_marriage/Spouse Jacob": "none/6 9/farmer 5 8 1 Jacob 7 8 3/pause 500/emote Jacob 20/speak Jacob \"I love you.$s#$b#I want to spend the rest of my life with you.$u\"/pause 800/faceDirection Jacob 1/pause 400/globalFade 1/pause 500/stopMusic/playMusic newlymarried/pause 1000/globalFade 0/end"
+      }
+    },
+    {
+      "LogName": "Jacob - First Morning After Marriage",
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "When": { "AllowJacobMarriage": "true" },
+      "Entries": {
+        "{{ModId}}_jacob_married_morning/Spouse Jacob/!SawEvent {{ModId}}_jacob_married_morning": "none/4 6/farmer 4 6 2 Jacob 4 4 2/skippable/pause 400/emote Jacob 20/speak Jacob \"I still can't believe this is real.$u#$b#That you chose me.$s\"/pause 500/speak Jacob \"Thank you. For everything.$u\"/pause 800/end conversation"
+      }
+    }
+  ]
+}

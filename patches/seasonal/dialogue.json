@@ -1,0 +1,48 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob - Spring Seasonal Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jacob",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "spring" },
+      "Entries": {
+        "spring_1": "The birds are returning. Spring always reminds me why I became a vet.$u",
+        "spring_2": "Eloise loves exploring when the weather warms up. She's been out since dawn.$h",
+        "spring_3": "The clinic's been busy with spring injuries. Fawns slipping on wet ground, that sort of thing.$s"
+      }
+    },
+    {
+      "LogName": "Jacob - Summer Seasonal Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jacob",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "summer" },
+      "Entries": {
+        "summer_1": "The heat doesn't bother me. I'd rather be hot than cold.$s",
+        "summer_2": "I've been checking on the wild horses more often. They need water in this weather.$u",
+        "summer_3": "You look tired. Make sure you're drinking enough water out there on the farm.$u#$b#I worry.$s"
+      }
+    },
+    {
+      "LogName": "Jacob - Fall Seasonal Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jacob",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "fall" },
+      "Entries": {
+        "fall_1": "The animals are preparing for winter. Instinct is a powerful thing.$s",
+        "fall_2": "Eloise wants to collect leaves for a school project. She's very particular about which ones.$h",
+        "fall_3": "Autumn's my favorite season. Everything feels quieter.$u"
+      }
+    },
+    {
+      "LogName": "Jacob - Winter Seasonal Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jacob",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "winter" },
+      "Entries": {
+        "winter_1": "The clinic gets quieter in winter. Fewer injuries, but more illness.$s",
+        "winter_2": "I prefer the cold. Fewer complications with animals.$u",
+        "winter_3": "It's a good night to stay inside. With you.$u#$b#If you want.$s"
+      }
+    }
+  ]
+}

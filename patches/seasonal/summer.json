@@ -1,0 +1,49 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob Seasonal SU1 - Tidal Pool (Summer, Village)",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "summer" },
+      "Entries": {
+        "{{ModId}}_jacob_su1_village/Friendship Jacob 1000/!SawEvent {{ModId}}_jacob_su1_village/Season summer/Time 1000 1600/!DayOfWeek Tue": "ocean/14 18/farmer 14 18 3 Jacob 12 18 3 Eloise 8 20 2/skippable/pause 500/speak Jacob \"Delilah used to say the rock pools were proof the world was stranger than we deserved.$s#$b#She'd spend whole afternoons here.$s#$b#Eloise gets it from her.$u\"/pause 600/speak Eloise \"DAD COME LOOK AT THIS ONE IT'S PURPLE$h\"/emote Jacob 56/pause 400/faceDirection Jacob 2/speak Jacob \"In a moment.$u\"/pause 300/faceDirection Jacob 3/speak Jacob \"In a moment.$u\"/pause 800/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal SU1 - Tidal Pool (Summer, Beach)",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpBeach",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "summer" },
+      "Entries": {
+        "{{ModId}}_jacob_su1_beach/Friendship Jacob 1000/!SawEvent {{ModId}}_jacob_su1_beach/Season summer/Time 1000 1600/!DayOfWeek Tue": "ocean/4 8/farmer 4 8 3 Jacob 2 8 3 Eloise 0 10 2/skippable/pause 500/speak Jacob \"Delilah used to say the rock pools were proof the world was stranger than we deserved.$s#$b#She'd spend whole afternoons here.$s#$b#Eloise gets it from her.$u\"/pause 600/speak Eloise \"DAD COME LOOK AT THIS ONE IT'S PURPLE$h\"/emote Jacob 56/pause 400/faceDirection Jacob 2/speak Jacob \"In a moment.$u\"/pause 300/faceDirection Jacob 3/speak Jacob \"In a moment.$u\"/pause 800/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal SU2 - Storm Warning (Summer, storm)",
+      "Action": "EditData",
+      "Target": "Data/Events/Farm",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "summer" },
+      "Entries": {
+        "{{ModId}}_jacob_su2/Friendship Jacob 1250/!SawEvent {{ModId}}_jacob_su2/Season summer/Weather 3": "rain/12 10/farmer 12 10 3 Jacob 14 10 3/skippable/pause 400/emote Jacob 16/speak Jacob \"You looked like you needed a hand.$u\"/pause 1200/speak Jacob \"I like storms.$u#$b#Delilah didn't.$s#$b#Strange what you end up keeping from people.$u\"/pause 1200/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal SU3 - Gerald's Release (Summer, Village)",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "summer" },
+      "Entries": {
+        "{{ModId}}_jacob_su3_village/SawEvent {{ModId}}_jacob_f1/!SawEvent {{ModId}}_jacob_su3_village/Season summer/DayOfMonth 20 21 22 23 24 25 26 27 28": "none/10 14/farmer 10 14 2 Jacob 8 14 2 Eloise 12 12 2/skippable/pause 300/emote Eloise 16/speak Eloise \"We are gathered here today to witness Gerald's return to the wild.$h\"/pause 400/speak Jacob \"I've prepared myself.$u\"/pause 400/move Jacob 1 0 2/speak Eloise \"Go, Gerald. Be free.$h\"/pause 800/speak Eloise \"...$h\"/pause 600/speak Eloise \"He can stay.$h\"/emote Jacob 56/pause 300/emote Eloise 20/pause 600/speak Jacob \"He was never going anywhere.$u\"/pause 400/speak Eloise \"I know. It was still a ceremony.$h\"/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal SU3 - Gerald's Release (Summer, Outskirts)",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarp",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "summer" },
+      "Entries": {
+        "{{ModId}}_jacob_su3_outskirts/SawEvent {{ModId}}_jacob_f1/!SawEvent {{ModId}}_jacob_su3_outskirts/Season summer/DayOfMonth 20 21 22 23 24 25 26 27 28": "none/16 14/farmer 16 14 2 Jacob 14 14 2 Eloise 18 12 2/skippable/pause 300/emote Eloise 16/speak Eloise \"We are gathered here today to witness Gerald's return to the wild.$h\"/pause 400/speak Jacob \"I've prepared myself.$u\"/pause 400/move Jacob 1 0 2/speak Eloise \"Go, Gerald. Be free.$h\"/pause 800/speak Eloise \"...$h\"/pause 600/speak Eloise \"He can stay.$h\"/emote Jacob 56/pause 300/emote Eloise 20/pause 600/speak Jacob \"He was never going anywhere.$u\"/pause 400/speak Eloise \"I know. It was still a ceremony.$h\"/pause 600/end conversation"
+      }
+    }
+  ]
+}

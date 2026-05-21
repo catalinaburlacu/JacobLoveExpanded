@@ -1,0 +1,12 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob Test Festival Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jacob",
+      "Entries": {
+        "festival_spring13": "Testing if this works.$s"
+      }
+    }
+  ]
+}

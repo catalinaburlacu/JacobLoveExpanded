@@ -1,0 +1,31 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob - Jealousy Event - Barn Meeting",
+      "Action": "EditData",
+      "Target": "Data/Events/Barn",
+      "When": { "AllowJacobMarriage": "true", "JacobDating": "true", "Hearts:Jacob |contains=8, 9, 10": true },
+      "Entries": {
+        "{{ModId}}_jacob_jealousy_1/Friendship Jacob 3500/!SawEvent {{ModId}}_jacob_jealousy_1/!FestivalDay": "none/6 10/farmer 6 10 0 Jacob 8 10 1 Clint 10 10 1/skippable/pause 400/emote Jacob 16/speak Jacob \"I saw you talking to Clint earlier.$s\"/pause 300/speak Jacob \"About what, exactly?$u\"/pause 400/speak Clint \"Whoa, buddy. Just checking on her tools.$u\"/emote Jacob 8/pause 300/speak Jacob \"Right. Sure.$s\"/question fork \"[He's just being helpful] / [You're jealous, aren't you?]\" {{ModId}}_jacob_jealousy_1_choice/fork {{ModId}}_jacob_jealousy_1_choice/speak Jacob \"I know. I'm sorry.$u#$b#I don't like it when...$s#$b#Never mind.$u\"/emote Jacob 20/pause 500/end conversation/:/speak Jacob \"Maybe I am.$s#$b#Is that so wrong?$u#$b#I don't want to lose you to someone who's actually... you know.$s\"/speak Jacob \"Forget I said anything.$u\"/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob - Unique Location Event - Hilltop at Sunset",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarp",
+      "When": { "AllowJacobMarriage": "true", "JacobRomanceLevel": "Intimate" },
+      "Entries": {
+        "{{ModId}}_jacob_special_sunset/Friendship Jacob 3000/!SawEvent {{ModId}}_jacob_special_sunset/Time 1800 2400/!FestivalDay": "none/16 8/farmer 16 8 0 Jacob 16 6 3/skippable/pause 600/speak Jacob \"I wanted to show you this place.$s#$b#I come here sometimes when I need to think.$u\"/pause 400/speak Jacob \"The view's not bad, is it?$u\"/pause 500/speak Jacob \"Neither are you.$s#$b#Standing here with me.$u\"/pause 700/emote Jacob 20/pause 300/speak Jacob \"This moment. I want to remember it exactly like this.$s\"/pause 1000/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob - Clinic Late Night Event",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_VetHouse",
+      "When": { "AllowJacobMarriage": "true", "Hearts:Jacob |contains=7, 8, 9, 10": true },
+      "Entries": {
+        "{{ModId}}_jacob_clinic_night/Friendship Jacob 2500/!SawEvent {{ModId}}_jacob_clinic_night/Time 2200 2600/!DayOfWeek Tue/!FestivalDay": "none/6 8/farmer 6 8 0 Jacob 6 6 1/skippable/pause 500/speak Jacob \"Long night. Emergency call from a farm outside town.$s\"/pause 300/speak Jacob \"But I'm glad you're here.$u\"/pause 400/speak Jacob \"Sit with me a moment?$u\"/pause 800/emote Jacob 20/speak Jacob \"Your presence... it helps.$s#$b#More than you know.$u\"/pause 600/end conversation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "Changes": [
+
+    {
+      "LogName": "Jacob - Egg Festival Dialogue (Spring 13)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/spring13",
+      "Priority": "Late",
+      "When": { "Festival Dialogues": "true" },
+      "Entries": {
+        "Jacob": "You look great out there.$s#$b#I meant to say that more this morning.$u#$b#I'm saying it now.$s",
+        "Jacob_y2": "Spring festivals aren't my thing.$u#$b#Too many people.$s#$b#But the event itself is... fine.$u"
+      }
+    },
+
+    {
+      "LogName": "Jacob - Flower Dance Dialogue (Spring 24)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/spring24",
+      "Priority": "Late",
+      "When": { "Festival Dialogues": "true", "Hearts:Jacob |contents=0, 1, 2, 3, 4": true },
+      "Entries": {
+        "Jacob": "I'm not good at this. I know I'm not good at this.$u#$b#I'm going to try anyway.$s#$b#If you're willing.$u",
+        "Jacob_y2": "I wasn't sure about dancing, but with you here it feels different.$s#$b#Easier.$u#$b#Like I'm where I'm supposed to be.$s"
+      }
+    },
+
+    {
+      "LogName": "Jacob - Luau Dialogue (Summer 11)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/summer11",
+      "Priority": "Late",
+      "When": { "Festival Dialogues": "true" },
+      "Entries": {
+        "Jacob": "I'm glad you're here.$u#$b#Summer's easier with you around.$s#$b#Not that I'd say that to anyone else.$u",
+        "Jacob_y2": "You always make summer better.$s#$b#Even when it's hot and crowded like this.$u#$b#Especially then, actually.$u"
+      }
+    },
+
+    {
+      "LogName": "Jacob - Moonlight Jellies Dialogue (Summer 28)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/summer28",
+      "Priority": "Late",
+      "When": { "Festival Dialogues": "true" },
+      "Entries": {
+        "Jacob": "The jellies remind me that some things are purely good.$u#$b#That they exist just to be beautiful.$s#$b#Like you.$u",
+        "Jacob_y2": "This is beautiful.$s#$b#You make it more so.$u#$b#I'm keeping that thought close.$s"
+      }
+    },
+
+    {
+      "LogName": "Jacob - Stardew Valley Fair Dialogue (Fall 16)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/fall16",
+      "Priority": "Late",
+      "When": { "Festival Dialogues": "true" },
+      "Entries": {
+        "Jacob": "I won something at the fishing booth.$u#$b#Here.$s#$b#I thought of you when I saw it.$u",
+        "Jacob_y2": "People keep looking at us.$u#$b#I'm not going to stop holding your hand though.$s#$b#Let them look.$u"
+      }
+    },
+
+    {
+      "LogName": "Jacob - Spirit's Eve Dialogue (Fall 27)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/fall27",
+      "Priority": "Late",
+      "When": { "Festival Dialogues": "true" },
+      "Entries": {
+        "Jacob": "You dressed up for this.$u#$b#I like that.$s#$b#It shows you care, even about things like festivals.$u",
+        "Jacob_y2": "Your costume looks good.$s#$b#You look good.$u#$b#I meant to compliment you before we left.$s"
+      }
+    },
+
+    {
+      "LogName": "Jacob - Ice Festival Dialogue (Winter 8)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/winter8",
+      "Priority": "Late",
+      "When": { "Festival Dialogues": "true" },
+      "Entries": {
+        "Jacob": "I should warn you I'm not a good skater.$u#$b#I'm going out there anyway.$s#$b#For you.$u",
+        "Jacob_y2": "I'm not the best skater, but I'm better than I used to be.$u#$b#Because of you.$s#$b#You've changed a lot about me.$u"
+      }
+    },
+
+    {
+      "LogName": "Jacob - Winter Star Festival Dialogue (Winter 25)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/winter25",
+      "Priority": "Late",
+      "When": { "Festival Dialogues": "true" },
+      "Entries": {
+        "Jacob": "Here.$u#$b#I thought about it for a while.$s#$b#I hope it shows how I feel about you.$u",
+        "Jacob_y2": "I was up early to spend more time with you before the festival.$s#$b#I wanted the day to be special.$u#$b#You make every day special, but this one more so.$s"
+      }
+    }
+
+  ]
+}

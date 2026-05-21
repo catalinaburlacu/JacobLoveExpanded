@@ -1,0 +1,49 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob Seasonal SP1 - Planting Day (Spring 5-10)",
+      "Action": "EditData",
+      "Target": "Data/Events/Farm",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "spring" },
+      "Entries": {
+        "{{ModId}}_jacob_sp1/Friendship Jacob 500/!SawEvent {{ModId}}_jacob_sp1/Season spring/Time 800 1300/DayOfMonth 5 6 7 8 9 10": "none/14 8/farmer 14 8 2 Jacob 12 6 2/skippable/pause 400/emote Jacob 16/speak Jacob \"I was just passing through.$u\"/pause 400/speak Jacob \"Do you want a hand?$u\"/pause 600/move Jacob 0 1 2/speak Jacob \"I know more about planting schedules than any vet should.$u#$b#Delilah's legacy.$s#$b#She made me help every spring. Said it was good for me.$s\"/pause 500/emote Jacob 20/pause 400/speak Jacob \"She wasn't wrong.$u\"/pause 800/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal SP2 - Eloise's Birdwatch (Spring, Village)",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "spring" },
+      "Entries": {
+        "{{ModId}}_jacob_sp2_village/Friendship Eloise 500/!SawEvent {{ModId}}_jacob_sp2_village/Season spring/Time 800 1200/DayOfWeek Sat Sun": "none/10 16/farmer 10 16 1 Eloise 8 14 1/skippable/pause 300/speak Eloise \"Shh. That one's new.$h\"/pause 600/speak Eloise \"Don't move.$h#$b#Don't breathe.$h\"/pause 900/move Jacob 4 0 1/speak Jacob \"Eloise it's-- oh.$u\"/pause 400/faceDirection Jacob 2/emote Jacob 20/pause 500/speak Jacob \"Lunch is on the counter when you're both done.$u\"/move Jacob -4 0 3/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal SP2 - Eloise's Birdwatch (Spring, Backyard)",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarpBackyard",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "spring" },
+      "Entries": {
+        "{{ModId}}_jacob_sp2_backyard/Friendship Eloise 500/!SawEvent {{ModId}}_jacob_sp2_backyard/Season spring/Time 800 1200/DayOfWeek Sat Sun": "none/4 6/farmer 4 6 1 Eloise 2 4 1/skippable/pause 300/speak Eloise \"Shh. That one's new.$h\"/pause 600/speak Eloise \"Don't move.$h#$b#Don't breathe.$h\"/pause 900/move Jacob 0 0 1/speak Jacob \"Eloise it's-- oh.$u\"/pause 400/faceDirection Jacob 2/emote Jacob 20/pause 500/speak Jacob \"Lunch is on the counter when you're both done.$u\"/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal SP3 - Vivienne Arrives (Spring, Village)",
+      "Action": "EditData",
+      "Target": "Data/Events/EastScarp_Village",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "spring" },
+      "Entries": {
+        "{{ModId}}_jacob_sp3_village/Friendship Jacob 750/!SawEvent {{ModId}}_jacob_sp3_village/Season spring/DayOfMonth 12 13 14 15 16 17 18 19 20": "none/10 20/farmer 10 20 0 Jacob 8 18 2 Eloise 12 18 0 Vivienne 6 18 1/skippable/pause 400/emote Vivienne 16/speak Vivienne \"You're the farmer. Jacob didn't describe you well enough.$u\"/pause 300/speak Jacob \"Mum, please.$u\"/pause 200/speak Vivienne \"You have a sensible face. I like sensible faces.$u\"/emote Jacob 8/pause 400/speak Eloise \"Gran is staying for two weeks. She's already moved the kitchen shelf.$h\"/pause 300/speak Jacob \"She moved it while I was standing there.$u\"/speak Vivienne \"It was in the wrong place.$u\"/emote Jacob 8/pause 600/end conversation"
+      }
+    },
+    {
+      "LogName": "Jacob Seasonal SP3 - Vivienne Arrives (Spring, Outskirts)",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_EastScarp",
+      "When": { "Enhanced Seasonal Dialogue": "true", "Season": "spring" },
+      "Entries": {
+        "{{ModId}}_jacob_sp3_outskirts/Friendship Jacob 750/!SawEvent {{ModId}}_jacob_sp3_outskirts/Season spring/DayOfMonth 12 13 14 15 16 17 18 19 20": "none/16 16/farmer 16 16 0 Jacob 14 14 2 Eloise 18 14 0 Vivienne 12 14 1/skippable/pause 400/emote Vivienne 16/speak Vivienne \"You're the farmer. Jacob didn't describe you well enough.$u\"/pause 300/speak Jacob \"Mum, please.$u\"/pause 200/speak Vivienne \"You have a sensible face. I like sensible faces.$u\"/emote Jacob 8/pause 400/speak Eloise \"Gran is staying for two weeks. She's already rearranged all the supplies.$h\"/pause 300/speak Jacob \"She rearranged while I was standing there.$u\"/speak Vivienne \"It was in the wrong place.$u\"/emote Jacob 8/pause 600/end conversation"
+      }
+    }
+  ]
+}

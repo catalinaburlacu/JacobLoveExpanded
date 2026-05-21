@@ -1,0 +1,37 @@
+{
+  "Changes": [
+    {
+      "LogName": "Jacob - Core Romance Status",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Fields": {
+        "Jacob": {
+          "CanBeRomanced": true,
+          "CanSocialize": true
+        }
+      }
+    },
+    {
+      "LogName": "Jacob - Marriage Enabled",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "When": { "AllowJacobMarriage": "true" },
+      "Fields": {
+        "Jacob": {
+          "CanMarry": true
+        }
+      }
+    },
+    {
+      "LogName": "Jacob - Marriage Disabled",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "When": { "AllowJacobMarriage": "false" },
+      "Fields": {
+        "Jacob": {
+          "CanMarry": false
+        }
+      }
+    }
+  ]
+}
