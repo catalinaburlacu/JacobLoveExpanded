@@ -8,11 +8,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Jacob": "4,5,6,7,8"
+        "Hearts:Jacob": "4,5,6,7,8,9,10"
       },
       "Entries": {
-        "Jacob": "You look nice today.$s#$b#I meant to tell you earlier, but I couldn't quite get the words out.$u#$b#...I'm telling you now.$s",
-        "Jacob_y2": "Festivals still aren't really my thing.$u#$b#Too crowded. Too loud.$s#$b#But having you here makes it easier somehow.$u"
+        "Jacob": "You look nice today.$l#$b#I meant to tell you earlier, but I couldn't quite get the words out.$u#$b#...I'm telling you now.$s",
+        "Jacob_y2": "Festivals still aren't really my thing.$u#$b#Too crowded. Too loud.$s#$b#But having you here makes it easier somehow.$l"
       }
     },
 
@@ -23,11 +23,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Eloise": "2, 3, 4, 5"
+        "Hearts:Eloise": "2, 3, 4, 5, 6, 7, 8, 9, 10"
       },
       "Entries": {
-        "Eloise": "I'm really glad you came!$s#$b#I was worried it'd feel lonely before you got here.$u#$b#Now it feels like the best day ever!",
-        "Eloise_y2": "I love the Egg Festival so much!$u#$b#It's even better when we all get to spend time together.$s"
+        "Eloise": "I'm really glad you came!$h#$b#I was worried it'd feel lonely before you got here.$u#$b#Now it feels like the best day ever!$h",
+        "Eloise_y2": "I love the Egg Festival so much!$h#$b#It's even better when we all get to spend time together."
       }
     },
 
@@ -38,11 +38,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Jacob": "3,4,5"
+        "Hearts:Jacob": "5,6,7,8,9,10"
       },
       "Entries": {
-        "Jacob": "I'm not very good at this.$u#$b#Truthfully, I almost talked myself out of asking you.$s#$b#But... I'd still like to dance with you, if you want to.$u",
-        "Jacob_y2": "I used to avoid things like this.$u#$b#Now I catch myself looking forward to them.$s#$b#Mostly because you're here.$u"
+        "Jacob": "I'm not very good at this.$u#$b#Truthfully, I almost talked myself out of asking you.$s#$b#But... I'd still like to dance with you, if you want to.$l",
+        "Jacob_y2": "I used to avoid things like this.$u#$b#Now I catch myself looking forward to them.#$b#Mostly because you're here.$h"
       }
     },
 
@@ -53,10 +53,10 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Eloise": "2,3,4"
+        "Hearts:Eloise": "2,3,4,5,6,7,8,9,10"
       },
       "Entries": {
-        "Eloise": "The Flower Dance is my favorite spring festival!$u#$b#Father usually gets nervous around big crowds... but he smiles more when you're here.$s",
+        "Eloise": "The Flower Dance is my favorite spring festival!$h#$b#Father usually gets nervous around big crowds... but he smiles more when you're here.",
         "Eloise_y2": "I hope Vincent asks me to dance this year.$u#$b#Do grown-ups get just as nervous about dancing as kids do?$s"
       }
     },
@@ -68,11 +68,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Jacob": "4,5,6,7,8"
+        "Hearts:Jacob": "6,7,8,9,10,11,12,13,14"
       },
       "Entries": {
-        "Jacob": "I'm glad you came.$u#$b#Summer festivals can wear me out, honestly.$s#$b#But you're good to have around.$u",
-        "Jacob_y2": "You make days like this easier.$s#$b#Even the hot, crowded ones.$u#$b#Especially those, actually.$s"
+        "Jacob": "I'm glad you came.$h#$b#Summer festivals can wear me out, honestly.$s#$b#But you're good to have around.$l",
+        "Jacob_y2": "You make days like this easier.$h#$b#Even the hot, crowded ones.#$b#Especially those, actually.$l"
       }
     },
 
@@ -85,8 +85,8 @@
         "Festival Dialogues": "true"
       },
       "Entries": {
-        "Eloise": "I love the Luau!$u#$b#There's so much food and everybody seems happier during summer.$s",
-        "Eloise_y2": "Summer festivals always feel warm and cozy to me.$u#$b#Maybe because everyone's together.$s"
+        "Eloise": "I love the Luau!$h#$b#There's so much food and everybody seems happier during summer.",
+        "Eloise_y2": "Summer festivals always feel warm and cozy to me.#$b#Maybe because everyone's together.$h"
       }
     },
 
@@ -97,11 +97,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Jacob": "5,6,7,8"
+        "Hearts:Jacob": "5,6,7,8,9,10,11,12,13,14"
       },
       "Entries": {
-        "Jacob": "The jellies are beautiful tonight.$u#$b#Quiet things like this remind me there's still good in the world.$s#$b#You do that too, actually.$u",
-        "Jacob_y2": "This used to make me feel a little sad.$s#$b#Now it mostly makes me grateful.$u#$b#I think that's because of you.$s"
+        "Jacob": "The jellies are beautiful tonight.$h#$b#Quiet things like this remind me there's still good in the world.$s#$b#You do that too, actually.$l",
+        "Jacob_y2": "This used to make me feel a little sad.$s#$b#Now it mostly makes me grateful.$h#$b#I think that's because of you.$l"
       }
     },
 
@@ -114,8 +114,8 @@
         "Festival Dialogues": "true"
       },
       "Entries": {
-        "Eloise": "They're so pretty!$u#$b#I like pretending the jellies are little stars floating on the ocean.$s",
-        "Eloise_y2": "I never get tired of seeing the jellies.$u#$b#It feels like a dream every single year.$s"
+        "Eloise": "They're so pretty!$h#$b#I like pretending the jellies are little stars floating on the ocean.",
+        "Eloise_y2": "I never get tired of seeing the jellies.#$b#It feels like a dream every single year.$h"
       }
     },
 
@@ -126,11 +126,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Jacob": "4, 5, 6"
+        "Hearts:Jacob": "4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14"
       },
       "Entries": {
-        "Jacob": "I won something at the fishing booth.$u#$b#It made me think of you, so... here.$s",
-        "Jacob_y2": "People stare sometimes.$u#$b#Maybe because they aren't used to seeing me like this.$s#$b#I don't really care anymore.$u"
+        "Jacob": "I won something at the fishing booth.$u#$b#It made me think of you, so... here.$l",
+        "Jacob_y2": "People stare sometimes.$u#$b#Maybe because they aren't used to seeing me like this.$s#$b#I don't really care anymore.$h"
       }
     },
 
@@ -143,8 +143,8 @@
         "Festival Dialogues": "true"
       },
       "Entries": {
-        "Eloise": "I tried the fishing game earlier!$u#$b#I wasn't very good, but it was still fun.$s",
-        "Eloise_y2": "You should take us fishing sometime!$u#$b#Father acts serious about it, but I think he likes it.$s"
+        "Eloise": "I tried the fishing game earlier!#$b#I wasn't very good, but it was still fun.$h",
+        "Eloise_y2": "You should take us fishing sometime!#$b#Father acts serious about it, but I think he likes it.$h"
       }
     },
 
@@ -155,11 +155,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Jacob": "5, 6, 7, 8"
+        "Hearts:Jacob": "5, 6, 7, 8, 9, 10, 11, 12, 13, 14"
       },
       "Entries": {
-        "Jacob": "You put effort into your costume.$u#$b#I noticed that right away.$s#$b#You always seem to care about the little things.$u",
-        "Jacob_y2": "You look good tonight.$s#$b#I kept meaning to tell you earlier, but... I got distracted looking at you.$u"
+        "Jacob": "You put effort into your costume.$h#$b#I noticed that right away.$h#$b#You always seem to care about the little things.$l",
+        "Jacob_y2": "You look good tonight.$h#$b#I kept meaning to tell you earlier, but... I got distracted looking at you.$l"
       }
     },
 
@@ -172,8 +172,8 @@
         "Festival Dialogues": "true"
       },
       "Entries": {
-        "Eloise": "I love dressing up for Spirit's Eve!$u#$b#It's the only festival where being a little weird is encouraged.$s",
-        "Eloise_y2": "I worked really hard on my costume this year!$u#$b#I hope you like it.$s"
+        "Eloise": "I love dressing up for Spirit's Eve!#$b#It's the only festival where being a little weird is encouraged.$h",
+        "Eloise_y2": "I worked really hard on my costume this year!#$b#I hope you like it.$h"
       }
     },
 
@@ -184,11 +184,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Jacob": "4, 5, 6, 7, 8"
+        "Hearts:Jacob": "7, 8, 9, 10, 11, 12, 13, 14"
       },
       "Entries": {
-        "Jacob": "I should probably warn you that I'm not a very good skater.$u#$b#Still... I wanted to try with you.$s",
-        "Jacob_y2": "I'm a little steadier on the ice these days.$u#$b#Eloise says I've been smiling more too.$s#$b#She's probably right.$u"
+        "Jacob": "I should probably warn you that I'm not a very good skater.$u#$b#Still... I wanted to try with you.$l",
+        "Jacob_y2": "I'm a little steadier on the ice these days.$h#$b#Eloise says I've been smiling more too.$l#$b#She's probably right.$h"
       }
     },
 
@@ -202,7 +202,7 @@
       },
       "Entries": {
         "Eloise": "Father keeps telling me not to run on the ice.$u#$b#But it's hard not to when everything's so exciting!$s",
-        "Eloise_y2": "Will you teach me how to skate properly someday?$u#$b#Pleeeeeease?$s"
+        "Eloise_y2": "Will you teach me how to skate properly someday?$u#$b#Pleeeeeease?"
       }
     },
 
@@ -213,11 +213,11 @@
       "Priority": "Late",
       "When": {
         "Festival Dialogues": "true",
-        "Hearts:Jacob": "5, 6, 7, 8"
+        "Hearts:Jacob": "8, 9, 10, 11, 12, 13, 14"
       },
       "Entries": {
-        "Jacob": "Here.$u#$b#I spent a long time thinking about what to get you.$s#$b#I wanted it to mean something.$u",
-        "Jacob_y2": "I woke up early today just so we'd have more time together before the festival.$s#$b#Somehow you've made this season feel warm again.$u"
+        "Jacob": "Here.$l#$b#I spent a long time thinking about what to get you.$u#$b#I wanted it to mean something.$l",
+        "Jacob_y2": "I woke up early today just so we'd have more time together before the festival.$l#$b#Somehow you've made this season feel warm again.$h"
       }
     },
 
@@ -230,8 +230,8 @@
         "Festival Dialogues": "true"
       },
       "Entries": {
-        "Eloise": "The Winter Star Festival always feels magical.$u#$b#I like when everyone gets cozy and happy together.$s",
-        "Eloise_y2": "This is one of my favorite nights of the year.$u#$b#I wish winter could stay peaceful like this forever.$s"
+        "Eloise": "The Winter Star Festival always feels magical.#$b#I like when everyone gets cozy and happy together.$h",
+        "Eloise_y2": "This is one of my favorite nights of the year.$h#$b#I wish winter could stay peaceful like this forever."
       }
     }
 
