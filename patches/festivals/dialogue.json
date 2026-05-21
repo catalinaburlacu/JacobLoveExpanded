@@ -6,10 +6,28 @@
       "Action": "EditData",
       "Target": "Data/Festivals/spring13",
       "Priority": "Late",
-      "When": { "Festival Dialogues": "true" },
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Jacob": "4,5,6,7,8"
+      },
       "Entries": {
-        "Jacob": "You look great out there.$s#$b#I meant to say that more this morning.$u#$b#I'm saying it now.$s",
-        "Jacob_y2": "Spring festivals aren't my thing.$u#$b#Too many people.$s#$b#But the event itself is... fine.$u"
+        "Jacob": "You look nice today.$s#$b#I meant to tell you earlier, but I couldn't quite get the words out.$u#$b#...I'm telling you now.$s",
+        "Jacob_y2": "Festivals still aren't really my thing.$u#$b#Too crowded. Too loud.$s#$b#But having you here makes it easier somehow.$u"
+      }
+    },
+
+    {
+      "LogName": "Eloise - Egg Festival Dialogue (Spring 13)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/spring13",
+      "Priority": "Late",
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Eloise": "2, 3, 4, 5"
+      },
+      "Entries": {
+        "Eloise": "I'm really glad you came!$s#$b#I was worried it'd feel lonely before you got here.$u#$b#Now it feels like the best day ever!",
+        "Eloise_y2": "I love the Egg Festival so much!$u#$b#It's even better when we all get to spend time together.$s"
       }
     },
 
@@ -18,10 +36,28 @@
       "Action": "EditData",
       "Target": "Data/Festivals/spring24",
       "Priority": "Late",
-      "When": { "Festival Dialogues": "true", "Hearts:Jacob |contents=0, 1, 2, 3, 4": true },
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Jacob": "3,4,5"
+      },
       "Entries": {
-        "Jacob": "I'm not good at this. I know I'm not good at this.$u#$b#I'm going to try anyway.$s#$b#If you're willing.$u",
-        "Jacob_y2": "I wasn't sure about dancing, but with you here it feels different.$s#$b#Easier.$u#$b#Like I'm where I'm supposed to be.$s"
+        "Jacob": "I'm not very good at this.$u#$b#Truthfully, I almost talked myself out of asking you.$s#$b#But... I'd still like to dance with you, if you want to.$u",
+        "Jacob_y2": "I used to avoid things like this.$u#$b#Now I catch myself looking forward to them.$s#$b#Mostly because you're here.$u"
+      }
+    },
+
+    {
+      "LogName": "Eloise - Flower Dance Dialogue (Spring 24)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/spring24",
+      "Priority": "Late",
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Eloise": "2,3,4"
+      },
+      "Entries": {
+        "Eloise": "The Flower Dance is my favorite spring festival!$u#$b#Father usually gets nervous around big crowds... but he smiles more when you're here.$s",
+        "Eloise_y2": "I hope Vincent asks me to dance this year.$u#$b#Do grown-ups get just as nervous about dancing as kids do?$s"
       }
     },
 
@@ -30,10 +66,27 @@
       "Action": "EditData",
       "Target": "Data/Festivals/summer11",
       "Priority": "Late",
-      "When": { "Festival Dialogues": "true" },
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Jacob": "4,5,6,7,8"
+      },
       "Entries": {
-        "Jacob": "I'm glad you're here.$u#$b#Summer's easier with you around.$s#$b#Not that I'd say that to anyone else.$u",
-        "Jacob_y2": "You always make summer better.$s#$b#Even when it's hot and crowded like this.$u#$b#Especially then, actually.$u"
+        "Jacob": "I'm glad you came.$u#$b#Summer festivals can wear me out, honestly.$s#$b#But you're good to have around.$u",
+        "Jacob_y2": "You make days like this easier.$s#$b#Even the hot, crowded ones.$u#$b#Especially those, actually.$s"
+      }
+    },
+
+    {
+      "LogName": "Eloise - Luau Dialogue (Summer 11)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/summer11",
+      "Priority": "Late",
+      "When": {
+        "Festival Dialogues": "true"
+      },
+      "Entries": {
+        "Eloise": "I love the Luau!$u#$b#There's so much food and everybody seems happier during summer.$s",
+        "Eloise_y2": "Summer festivals always feel warm and cozy to me.$u#$b#Maybe because everyone's together.$s"
       }
     },
 
@@ -42,10 +95,27 @@
       "Action": "EditData",
       "Target": "Data/Festivals/summer28",
       "Priority": "Late",
-      "When": { "Festival Dialogues": "true" },
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Jacob": "5,6,7,8"
+      },
       "Entries": {
-        "Jacob": "The jellies remind me that some things are purely good.$u#$b#That they exist just to be beautiful.$s#$b#Like you.$u",
-        "Jacob_y2": "This is beautiful.$s#$b#You make it more so.$u#$b#I'm keeping that thought close.$s"
+        "Jacob": "The jellies are beautiful tonight.$u#$b#Quiet things like this remind me there's still good in the world.$s#$b#You do that too, actually.$u",
+        "Jacob_y2": "This used to make me feel a little sad.$s#$b#Now it mostly makes me grateful.$u#$b#I think that's because of you.$s"
+      }
+    },
+
+    {
+      "LogName": "Eloise - Moonlight Jellies Dialogue (Summer 28)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/summer28",
+      "Priority": "Late",
+      "When": {
+        "Festival Dialogues": "true"
+      },
+      "Entries": {
+        "Eloise": "They're so pretty!$u#$b#I like pretending the jellies are little stars floating on the ocean.$s",
+        "Eloise_y2": "I never get tired of seeing the jellies.$u#$b#It feels like a dream every single year.$s"
       }
     },
 
@@ -54,10 +124,27 @@
       "Action": "EditData",
       "Target": "Data/Festivals/fall16",
       "Priority": "Late",
-      "When": { "Festival Dialogues": "true" },
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Jacob": "4, 5, 6"
+      },
       "Entries": {
-        "Jacob": "I won something at the fishing booth.$u#$b#Here.$s#$b#I thought of you when I saw it.$u",
-        "Jacob_y2": "People keep looking at us.$u#$b#I'm not going to stop holding your hand though.$s#$b#Let them look.$u"
+        "Jacob": "I won something at the fishing booth.$u#$b#It made me think of you, so... here.$s",
+        "Jacob_y2": "People stare sometimes.$u#$b#Maybe because they aren't used to seeing me like this.$s#$b#I don't really care anymore.$u"
+      }
+    },
+
+    {
+      "LogName": "Eloise - Stardew Valley Fair Dialogue (Fall 16)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/fall16",
+      "Priority": "Late",
+      "When": {
+        "Festival Dialogues": "true"
+      },
+      "Entries": {
+        "Eloise": "I tried the fishing game earlier!$u#$b#I wasn't very good, but it was still fun.$s",
+        "Eloise_y2": "You should take us fishing sometime!$u#$b#Father acts serious about it, but I think he likes it.$s"
       }
     },
 
@@ -66,10 +153,27 @@
       "Action": "EditData",
       "Target": "Data/Festivals/fall27",
       "Priority": "Late",
-      "When": { "Festival Dialogues": "true" },
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Jacob": "5, 6, 7, 8"
+      },
       "Entries": {
-        "Jacob": "You dressed up for this.$u#$b#I like that.$s#$b#It shows you care, even about things like festivals.$u",
-        "Jacob_y2": "Your costume looks good.$s#$b#You look good.$u#$b#I meant to compliment you before we left.$s"
+        "Jacob": "You put effort into your costume.$u#$b#I noticed that right away.$s#$b#You always seem to care about the little things.$u",
+        "Jacob_y2": "You look good tonight.$s#$b#I kept meaning to tell you earlier, but... I got distracted looking at you.$u"
+      }
+    },
+
+    {
+      "LogName": "Eloise - Spirit's Eve Dialogue (Fall 27)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/fall27",
+      "Priority": "Late",
+      "When": {
+        "Festival Dialogues": "true"
+      },
+      "Entries": {
+        "Eloise": "I love dressing up for Spirit's Eve!$u#$b#It's the only festival where being a little weird is encouraged.$s",
+        "Eloise_y2": "I worked really hard on my costume this year!$u#$b#I hope you like it.$s"
       }
     },
 
@@ -78,10 +182,27 @@
       "Action": "EditData",
       "Target": "Data/Festivals/winter8",
       "Priority": "Late",
-      "When": { "Festival Dialogues": "true" },
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Jacob": "4, 5, 6, 7, 8"
+      },
       "Entries": {
-        "Jacob": "I should warn you I'm not a good skater.$u#$b#I'm going out there anyway.$s#$b#For you.$u",
-        "Jacob_y2": "I'm not the best skater, but I'm better than I used to be.$u#$b#Because of you.$s#$b#You've changed a lot about me.$u"
+        "Jacob": "I should probably warn you that I'm not a very good skater.$u#$b#Still... I wanted to try with you.$s",
+        "Jacob_y2": "I'm a little steadier on the ice these days.$u#$b#Eloise says I've been smiling more too.$s#$b#She's probably right.$u"
+      }
+    },
+
+    {
+      "LogName": "Eloise - Ice Festival Dialogue (Winter 8)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/winter8",
+      "Priority": "Late",
+      "When": {
+        "Festival Dialogues": "true"
+      },
+      "Entries": {
+        "Eloise": "Father keeps telling me not to run on the ice.$u#$b#But it's hard not to when everything's so exciting!$s",
+        "Eloise_y2": "Will you teach me how to skate properly someday?$u#$b#Pleeeeeease?$s"
       }
     },
 
@@ -90,10 +211,27 @@
       "Action": "EditData",
       "Target": "Data/Festivals/winter25",
       "Priority": "Late",
-      "When": { "Festival Dialogues": "true" },
+      "When": {
+        "Festival Dialogues": "true",
+        "Hearts:Jacob": "5, 6, 7, 8"
+      },
       "Entries": {
-        "Jacob": "Here.$u#$b#I thought about it for a while.$s#$b#I hope it shows how I feel about you.$u",
-        "Jacob_y2": "I was up early to spend more time with you before the festival.$s#$b#I wanted the day to be special.$u#$b#You make every day special, but this one more so.$s"
+        "Jacob": "Here.$u#$b#I spent a long time thinking about what to get you.$s#$b#I wanted it to mean something.$u",
+        "Jacob_y2": "I woke up early today just so we'd have more time together before the festival.$s#$b#Somehow you've made this season feel warm again.$u"
+      }
+    },
+
+    {
+      "LogName": "Eloise - Winter Star Festival Dialogue (Winter 25)",
+      "Action": "EditData",
+      "Target": "Data/Festivals/winter25",
+      "Priority": "Late",
+      "When": {
+        "Festival Dialogues": "true"
+      },
+      "Entries": {
+        "Eloise": "The Winter Star Festival always feels magical.$u#$b#I like when everyone gets cozy and happy together.$s",
+        "Eloise_y2": "This is one of my favorite nights of the year.$u#$b#I wish winter could stay peaceful like this forever.$s"
       }
     }
 
